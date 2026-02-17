@@ -1,0 +1,1 @@
+This excercise is about using patters for propmting
