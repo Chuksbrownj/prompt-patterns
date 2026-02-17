@@ -41,6 +41,13 @@ Addressing climate change requires a global shift toward renewable energy and th
 
 
 ### Comparative: "Compare the effects of climate change on coastal vs inland regions in 5 bullet points."
+While the entire planet is warming, the physical and economic consequences vary significantly based on geography. Here is how the impacts diverge:
+
+* **Primary Water Threats:** **Coastal regions** face the direct threat of sea-level rise and "sunny day flooding," whereas **inland regions** are more susceptible to the depletion of freshwater aquifers and the shrinking of inland lakes and reservoirs.
+* **Extreme Weather Profiles:** **Coastal areas** experience intensified tropical cyclones and storm surges that cause immediate structural devastation; in contrast, **inland areas** are prone to "heat islands" and more frequent land-based disasters like convective supercells and tornadoes.
+* **Agricultural Challenges:** **Inland regions** struggle with "flash droughts" and shifting growing seasons that threaten staple crop yields; **coastal agriculture** faces "saltwater intrusion," where rising brine levels seep into the soil, killing crops and contaminating local wells.
+* **Infrastructure Vulnerability:** **Coastal infrastructure** (ports, bridges, and power plants) is at risk of permanent submersion or salt-induced corrosion; **inland infrastructure** faces damage from ground instability caused by permafrost thaw or the buckling of roads and rails during extreme heatwaves.
+* **Ecosystem Shifts:** **Coastal biomes** are losing protective barriers like mangroves and salt marshes to the rising tide; **inland biomes** are seeing massive shifts in forest composition and an increased risk of catastrophic wildfires due to drier vegetation.
 
 
 ## Document the improvement in clarity and usefulness of the outputs.
