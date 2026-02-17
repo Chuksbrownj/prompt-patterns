@@ -51,4 +51,4 @@ While the entire planet is warming, the physical and economic consequences vary 
 
 
 ## Document the improvement in clarity and usefulness of the outputs.
-
+The output improved as my prompt were more presice in the sense that I restricted the output in the number of words to use and specified the target audience (i.e high school students) and I was also specific in geographic landscape, that help in restricting the model to a specified output instead of random.
